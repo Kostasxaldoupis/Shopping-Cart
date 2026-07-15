@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Teamgeist",
+    "price": 10.99,
+    "imgUrl": "/imgs/Teamgeist.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Jabulani",
+    "price": 5000.00,
+    "imgUrl": "/imgs/Jabulani.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Brazuca",
+    "price": 1100.99,
+    "imgUrl": "/imgs/BrazucaImg.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rihla",
+    "price": 10.99,
+    "imgUrl": "/imgs/RihlaImg.jpg"
+  }
+]
